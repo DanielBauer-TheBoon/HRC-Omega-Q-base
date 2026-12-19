@@ -30,3 +30,11 @@ F1 provides traceable knowledge; F2 and F3 exchange documented inputs; F4 compar
 The HRC-Q audit remains independent of the historical HRC/C12 archive and the personal directive. Standalone readiness remains BLOCKED until its applicable clean-start gate passes. Physical validity is NOT TESTED. Public participation is voluntary.
 
 Licence of newly authored architecture documentation: CC BY-SA 4.0, subject to the source-specific licence of any referenced work.
+
+## Independent participation paths
+
+- **A — Science:** [Science invitation](SCIENCE_INVITATION.md) and [Research roadmap](ROADMAP.md). No adoption of the personal directive required.
+- **B — Personal directive:** [Personal declaration and transmission record](05_CIVIC_PARTICIPATION/README.md).
+- **C — Voluntary participation:** [Reusable template](05_CIVIC_PARTICIPATION/PUBLIC_CORRESPONDENCE_TEMPLATE.md) and [Cooperation invitation](05_CIVIC_PARTICIPATION/COOPERATION_INVITATION.md).
+
+[Path mapping and independence](05_CIVIC_PARTICIPATION/PATH_DERIVATION.md). These paths are separate; sOS gGmbH is only a potential later operations option.
