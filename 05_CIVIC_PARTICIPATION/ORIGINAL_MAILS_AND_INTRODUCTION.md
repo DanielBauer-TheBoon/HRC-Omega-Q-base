@@ -2,7 +2,7 @@
 
 Daniel Bauer · 19. Dezember 2026
 
-Als ich mich mit der Möglichkeit befasste, Wehrdienst zu leisten und mich darüber hinaus zu verpflichten, entschied ich mich aus ethischen Gründen für die Kriegsdienstverweigerung und den Zivildienst. Damals gab es viele Plattformen, die mich mit Formulierungshilfen und Mustertexten bei diesem Prozess unterstützten.
+Als ich mich mit der Möglichkeit befassen musste, Wehrdienst zu leisten und mich darüber hinaus zu verpflichten, entschied ich mich aus ethischen Gründen für die Kriegsdienstverweigerung und den Zivildienst. Damals gab es viele Plattformen, die mich mit Formulierungshilfen und Mustertexten bei diesem Prozess unterstützten.
 
 Ich sehe die hier angebotene Möglichkeit als einen vergleichbaren Ansatz gemeinschaftlicher, dezentraler und gegenseitiger Unterstützung bei ethisch relevanten Vorgängen. Sie dient der freiwilligen, eigenverantwortlichen Artikulation persönlicher Anliegen.
 
