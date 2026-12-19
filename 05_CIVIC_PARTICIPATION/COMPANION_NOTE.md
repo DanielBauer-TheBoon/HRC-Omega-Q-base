@@ -13,6 +13,7 @@ Die sOS gGmbH bleibt eine mögliche spätere Operationsbasis, getrennt von wisse
 - [Wissenschaftlicher Einstieg](../SCIENCE_INVITATION.md)
 - [Forschungsroadmap](../ROADMAP.md)
 - [Persönliche Erklärung](PERSONAL_DECLARATION.md)
+- [Persönliche Einleitung und Originalschreiben](ORIGINAL_MAILS_AND_INTRODUCTION.md)
 - [Vorlage](PUBLIC_CORRESPONDENCE_TEMPLATE.md)
 - [Zuordnung der Pfade](PATH_DERIVATION.md)
 - [Versandprotokoll](TRANSMISSION_PROTOCOL.md)
