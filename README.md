@@ -12,6 +12,14 @@ Welcome. The aim is a **General Science Human Repository**, an open registry and
 
 The example joins discrete forms and checks both input projections with their residual cells. It runs locally and adds no dependency to the architecture. [V2 reference and proof register](https://github.com/DanielBauer-TheBoon/C12-HRC-Algebra-Formula-Collection/tree/main/Brueckengeometriesprache/V2).
 
+[Zenodo · V2 · 0.2.0-alpha](https://doi.org/10.5281/zenodo.25454309) · [Cube decomposition and address checks](https://github.com/DanielBauer-TheBoon/C12-HRC-Algebra-Formula-Collection/blob/09546f4fa2551d205a359e93d47b38be193a17cb/Brueckengeometriesprache/V2/HRC-Q_V2_Anhang_Wuerfel.pdf)
+
+### What the data check can detect
+
+The Python adapter compares the returned cell sets and residual lists with the inputs supplied for verification. Reordering the same cells passes. In a separate test, changing one returned address from (0, 0, 0) to (0, 0, 4) failed the check. The adapter does not observe the transmission channel or identify where a discrepancy arose.
+
+**Messgrenze.** Der Takt ordnet die Modellschritte. Für den Datenvergleich zählt, ob sich die geprüften Angaben gegenüber der Referenz ändern. Bleiben die geprüften Werte gleich, lässt sich an ihnen keine Störung ablesen. Ein abweichendes Ergebnis allein belegt weder einen Kanalfehler noch einen Eingriff.
+
 ### Quadral view · C12-Linse
 
 [Open the offline example](https://github.com/DanielBauer-TheBoon/C12-HRC-Algebra-Formula-Collection/blob/main/Brueckengeometriesprache/V2/Start.html) by downloading the HTML file and expanding **Optionale Ansicht · Quadraltafel**. The four readings share a single 4 × 4 input. In the example, the sum is 26/9 and the three contrasts are −8/9, 0 and −4/9. Two different inputs produce the same readings. Keep the original cells or the reconstruction data if later operations need individual values.
