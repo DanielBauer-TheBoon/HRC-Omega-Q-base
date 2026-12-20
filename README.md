@@ -12,6 +12,14 @@ Welcome. The aim is a **General Science Human Repository**, an open registry and
 
 The example joins discrete forms and checks both input projections with their residual cells. It runs locally and adds no dependency to the architecture. [V2 reference and proof register](https://github.com/DanielBauer-TheBoon/C12-HRC-Algebra-Formula-Collection/tree/main/Brueckengeometriesprache/V2).
 
+### Quadral view · C12-Linse
+
+[Open the offline example](https://github.com/DanielBauer-TheBoon/C12-HRC-Algebra-Formula-Collection/blob/main/Brueckengeometriesprache/V2/Start.html) by downloading the HTML file and expanding **Optionale Ansicht · Quadraltafel**. The four readings share a single 4 × 4 input. In the example, the sum is 26/9 and the three contrasts are −8/9, 0 and −4/9. Two different inputs produce the same readings. Keep the original cells or the reconstruction data if later operations need individual values.
+
+Die **Innenansicht** ist die optionale C12-Linse. Sie zeigt Summe und drei Vergleiche derselben Tafel. „Closed to user“ bezeichnet hier einen möglichen Einsatz in einer zugangsbeschränkten Anwendung. Zugriffsrechte und eine gegebenenfalls benötigte Verschlüsselung liegen bei der einbindenden Anwendung. Der veröffentlichte Adapter enthält beides nicht.
+
+This view provides neither encryption nor access control. A host application that needs either must supply it separately.
+
 ## Omega Tree
 
 | Module | Independent role |
