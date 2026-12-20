@@ -6,6 +6,12 @@ Welcome. The aim is a **General Science Human Repository**, an open registry and
 
 [Direct Note](DIRECT_NOTE.md) · Reference: `OMEGA-DIRECT-20261219-01`
 
+## Optional Python example for OMEGA-F2
+
+[Try the adapter](examples/hrcq/) · [See the input and output](examples/hrcq/beispiel.py) · [Contribute](CONTRIBUTING.md) · [Report a problem](https://github.com/DanielBauer-TheBoon/HRC-Omega-Q-base/issues/new)
+
+The example joins discrete forms and checks both input projections with their residual cells. It runs locally and adds no dependency to the architecture. [V2 reference and proof register](https://github.com/DanielBauer-TheBoon/C12-HRC-Algebra-Formula-Collection/tree/main/Brueckengeometriesprache/V2).
+
 ## Omega Tree
 
 | Module | Independent role |
